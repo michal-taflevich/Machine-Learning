@@ -6,7 +6,7 @@ A supervised machine learning project that classifies short texts into six emoti
 **joy, sadness, anger, fear, love and surprise**.
 
 ## Dataset
-[Emotions dataset for NLP](https://www.kaggle.com/) from Kaggle — thousands of labeled text samples, each tagged with one of six emotions.
+*Emotions dataset for NLP* from Kaggle — thousands of labeled text samples, each tagged with one of six emotions.
 
 ## Approach
 - **Model:** Multinomial Naive Bayes classifier
@@ -18,11 +18,14 @@ A supervised machine learning project that classifies short texts into six emoti
 ## Results
 | Metric | Score |
 |--------|-------|
-| Accuracy | XX% |
+| Macro F1 | 0.73 |
+
+Macro F1 gives every emotion equal weight, so rare emotions like *surprise*
+count as much as common ones like *joy* and *sadness*.
 
 ## How to Run
 1. Click the **Open in Colab** badge above
-2. Download the dataset from Kaggle and upload it to the notebook
+2. Upload the dataset file to the notebook
 3. Run all cells (**Runtime → Run all**)
 
 ## Tech Stack
