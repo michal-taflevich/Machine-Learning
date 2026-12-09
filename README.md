@@ -1,6 +1,6 @@
 # Emotion Classification in Text using Naive Bayes
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/michaltap2003-sketch/Machine-Learning/blob/main/Project.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/michal-taflevich/Machine-Learning/blob/main/Project.ipynb)
 
 A supervised machine learning project that classifies short texts into six emotions:
 **joy, sadness, anger, fear, love and surprise**.
